@@ -1,20 +1,24 @@
-import { AuroraBackground } from './components/AuroraBackground'
+import { CreativeMeshBackground } from './components/background/CreativeMeshBackground'
+import { B2BPartnershipSection } from './components/B2BPartnershipSection'
+import { FooterCTA } from './components/FooterCTA'
+import { GDTXAdvantageSection } from './components/GDTXAdvantageSection'
 import { HeroSection } from './components/HeroSection'
+import { MajorsScrollytelling } from './components/MajorsScrollytelling'
+import { RoadmapSection } from './components/RoadmapSection'
+import { WhyVietMySection } from './components/WhyVietMySection'
 
 export default function App() {
   return (
-    <AuroraBackground>
+    <CreativeMeshBackground>
       <main>
         <HeroSection />
-        <section
-          id="dang-ky"
-          className="mx-auto max-w-6xl px-4 py-16 text-center text-slate-400 sm:px-6"
-        >
-          <p className="text-sm">
-            Các section scrollytelling tiếp theo sẽ được triển khai sau khi bạn phản hồi Phase 1.
-          </p>
-        </section>
+        <GDTXAdvantageSection />
+        <RoadmapSection />
+        <WhyVietMySection />
+        <MajorsScrollytelling />
+        <B2BPartnershipSection />
+        <FooterCTA />
       </main>
-    </AuroraBackground>
+    </CreativeMeshBackground>
   )
 }
